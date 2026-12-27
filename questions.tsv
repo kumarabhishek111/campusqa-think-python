@@ -1,0 +1,25 @@
+What is debugging?	Finding and correcting bugs.
+What is an algorithm?	A general process for solving a category of problems.
+What is a dictionary?	A mapping from keys to values.
+What is recursion?	A function calling itself.
+What is a tuple?	An immutable sequence.
+What is aliasing?	Several variables refer to the same object.
+What is a stack diagram?	A drawing of function frames, variables and values.
+What is an accumulator?	A loop variable that accumulates a result.
+What is iteration?	Repeated execution through a loop or recursive call.
+What is a fruitful function?	A function that returns a value.
+What happens if a recursion never reaches a base case?	Calls keep repeating, with no normal termination.
+Why can strings serve as dictionary keys while lists cannot?	Strings are immutable and hashable. Lists are mutable and unhashable.
+What does divmod return and in what order?	A tuple with quotient first and remainder second.
+How does a deep copy treat objects embedded inside other embedded objects?	It recursively copies the embedded objects too.
+What happens to the corresponding parameter when a function is called with an argument?	The argument value is assigned to the parameter.
+Why is a computed value stored in a memo?	It avoids repeating a computation later.
+If two variables refer to the same list, how does a change through one affect the other?	Both references see the change because the list is shared.
+Why does a binary search require a sorted sequence?	The order lets the search rule out one half after a comparison.
+How can a function change a list parameter without changing which object the caller's variable refers to?	Mutate the shared list in place, for example by appending. Reassigning the local variable alone cannot do it.
+Why might testing two floating point values for exact equality fail after repeated calculations?	Rounding introduces small differences in approximate representations.
+What is the tuition fee for Python at LPU in 2027?	Abstain
+Which GPU does the author recommend for training GPT-4?	Abstain
+What is the exam timetable for the MCA batch in Bokaro?	Abstain
+What syntax did Python 3.13 introduce for type parameter defaults?	Abstain
+Which AWS region is cheapest for a Django deployment?	Abstain

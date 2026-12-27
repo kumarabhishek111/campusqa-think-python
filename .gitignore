@@ -1,0 +1,8 @@
+runtime/
+*.gguf
+*.zip
+__pycache__/
+book.tex
+passages.json
+before.json
+after.json
